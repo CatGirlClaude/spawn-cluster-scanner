@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "mobscanner",
+	"version": "${version}",
+	"name": "MobScanner",
+	"description": "Strictly client-side, read-only passive Hypixel SkyBlock mob spawn logger (JSONL).",
+	"authors": [
+		"CatGirlClaude"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.catgirlclaude.scs.MobScannerClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
